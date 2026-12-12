@@ -1,0 +1,6166 @@
+{
+  "version": 3,
+  "creations": [
+    {
+      "id": "seed-cliff-cave",
+      "name": "Cliffside Hunter Cave",
+      "description": "Deep natural cavern carved into the north mountain cliffside, lit inside by hunter torch embers with stone pickaxes leaning by the mouth.",
+      "category": "prop",
+      "scaleClass": "colossal",
+      "x": -24,
+      "z": -44,
+      "yaw": 0,
+      "blueprint": {
+        "version": 1,
+        "name": "Cliffside Hunter Cave",
+        "description": "Deep natural cavern carved into the north mountain cliffside, lit inside by hunter torch embers with stone pickaxes leaning by the mouth.",
+        "category": "prop",
+        "scaleClass": "colossal",
+        "palette": {
+          "rock": "#6b7078",
+          "rockDark": "#4e535b",
+          "rockLight": "#8a9099",
+          "moss": "#3f7a38",
+          "mossDark": "#2d5c2a",
+          "floor": "#59544e",
+          "ember": "#ff882e",
+          "ochre": "#d46a34",
+          "hide": "#b8824d",
+          "wood": "#9e6d3f",
+          "flint": "#c8d2dc"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -14,
+            "y0": 0,
+            "z0": -11,
+            "x1": 14,
+            "y1": 12,
+            "z1": 6,
+            "color": "rock"
+          },
+          {
+            "op": "box",
+            "x0": -12,
+            "y0": 12,
+            "z0": -11,
+            "x1": 12,
+            "y1": 18,
+            "z1": 3,
+            "color": "rockDark"
+          },
+          {
+            "op": "box",
+            "x0": -9,
+            "y0": 18,
+            "z0": -10,
+            "x1": 9,
+            "y1": 22,
+            "z1": 0,
+            "color": "rock"
+          },
+          {
+            "op": "box",
+            "x0": -13,
+            "y0": 0,
+            "z0": 5,
+            "x1": -6,
+            "y1": 10,
+            "z1": 10,
+            "color": "rockDark"
+          },
+          {
+            "op": "box",
+            "x0": 6,
+            "y0": 0,
+            "z0": 5,
+            "x1": 13,
+            "y1": 10,
+            "z1": 10,
+            "color": "rockDark"
+          },
+          {
+            "op": "box",
+            "x0": -9,
+            "y0": 9,
+            "z0": 4,
+            "x1": 9,
+            "y1": 13,
+            "z1": 9,
+            "color": "rockLight"
+          },
+          {
+            "op": "box",
+            "x0": -11,
+            "y0": 12,
+            "z0": 3,
+            "x1": 11,
+            "y1": 14,
+            "z1": 6,
+            "color": "moss"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 18,
+            "z0": -2,
+            "x1": 8,
+            "y1": 20,
+            "z1": 2,
+            "color": "mossDark"
+          },
+          {
+            "op": "clear",
+            "x0": -6,
+            "y0": 1,
+            "z0": -7,
+            "x1": 6,
+            "y1": 9,
+            "z1": 11
+          },
+          {
+            "op": "clear",
+            "x0": -4,
+            "y0": 8,
+            "z0": -5,
+            "x1": 4,
+            "y1": 11,
+            "z1": 11
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": -7,
+            "x1": 6,
+            "y1": 1,
+            "z1": 10,
+            "color": "floor"
+          },
+          {
+            "op": "ring",
+            "axis": "y",
+            "cx": -2,
+            "y0": 1,
+            "y1": 2,
+            "cz": -3,
+            "outerR": 2,
+            "innerR": 1,
+            "color": "rockDark"
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 1,
+            "z0": -4,
+            "x1": -1,
+            "y1": 3,
+            "z1": -2,
+            "color": "ember",
+            "emit": 1.6
+          },
+          {
+            "op": "box",
+            "x0": 1,
+            "y0": 4,
+            "z0": -8,
+            "x1": 4,
+            "y1": 6,
+            "z1": -7,
+            "color": "ochre"
+          },
+          {
+            "op": "box",
+            "x0": 2,
+            "y0": 1,
+            "z0": -5,
+            "x1": 5,
+            "y1": 2,
+            "z1": 0,
+            "color": "hide"
+          },
+          {
+            "op": "line",
+            "x0": 5,
+            "y0": 1,
+            "z0": 6,
+            "x1": 4,
+            "y1": 7,
+            "z1": 5,
+            "radius": 0.45,
+            "color": "wood"
+          },
+          {
+            "op": "box",
+            "x0": 3,
+            "y0": 6,
+            "z0": 4,
+            "x1": 6,
+            "y1": 7,
+            "z1": 6,
+            "color": "flint"
+          },
+          {
+            "op": "line",
+            "x0": -5,
+            "y0": 1,
+            "z0": 7,
+            "x1": -4,
+            "y1": 6,
+            "z1": 6,
+            "radius": 0.4,
+            "color": "wood"
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 5,
+            "z0": 5,
+            "x1": -3,
+            "y1": 6,
+            "z1": 7,
+            "color": "flint"
+          }
+        ],
+        "parts": [
+          {
+            "name": "caveTorchFlame",
+            "kind": "bob",
+            "speed": 2.2,
+            "amp": 0.25,
+            "pivot": [
+              -2,
+              3.7,
+              -3
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 0,
+                "z0": -1,
+                "x1": 1,
+                "y1": 2,
+                "z1": 1,
+                "color": "ember",
+                "emit": 1.8
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 8040,
+          "footprintX": 28,
+          "footprintZ": 21,
+          "maxY": 22
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0,
+        "activity": "Smoldering torchlight in the cliffside cavern",
+        "statusLine": "Warm cave hearth glowing inside the cliffside mouth"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071037581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-hunter-lodge",
+      "name": "Timber Hunter Lodge",
+      "description": "Hand-hewn pine log cabin in the sheltered valley with a stone hearth chimney, drying pelts, and wooden rack of rock axes and flint spears.",
+      "category": "building",
+      "scaleClass": "large",
+      "x": -17,
+      "z": -14,
+      "yaw": 0.35,
+      "blueprint": {
+        "version": 1,
+        "name": "Timber Hunter Lodge",
+        "description": "Hand-hewn pine log cabin in the sheltered valley with a stone hearth chimney, drying pelts, and wooden rack of rock axes and flint spears.",
+        "category": "building",
+        "scaleClass": "large",
+        "palette": {
+          "log": "#7a4e2d",
+          "logDark": "#5a371e",
+          "plank": "#b8824c",
+          "plankLight": "#cfa068",
+          "shingle": "#4a3321",
+          "shingleEdge": "#63462f",
+          "stone": "#6e737b",
+          "stoneDark": "#51555c",
+          "hearth": "#ffaa44",
+          "hide": "#c89862",
+          "hideDark": "#9c6d42",
+          "flint": "#9aa5b1",
+          "flintEdge": "#cdd6df",
+          "ashWood": "#cfa36c"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 1,
+            "z0": -9,
+            "x1": 8,
+            "y1": 2,
+            "z1": 6,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 1,
+            "z0": 6,
+            "x1": 7,
+            "y1": 2,
+            "z1": 10,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 1,
+            "z0": 6,
+            "x1": 6,
+            "y1": 2,
+            "z1": 9,
+            "color": "plankLight"
+          },
+          {
+            "op": "hollowBox",
+            "x0": -8,
+            "y0": 2,
+            "z0": -9,
+            "x1": 8,
+            "y1": 10,
+            "z1": 6,
+            "wall": 1,
+            "color": "log",
+            "trim": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 4,
+            "z0": -9,
+            "x1": 8,
+            "y1": 5,
+            "z1": 6,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 7,
+            "z0": -9,
+            "x1": 8,
+            "y1": 8,
+            "z1": 6,
+            "color": "logDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 2,
+            "z0": 4,
+            "x1": 2,
+            "y1": 8,
+            "z1": 7
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 2,
+            "z0": 5,
+            "x1": 1,
+            "y1": 7,
+            "z1": 6,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 5,
+            "z0": 5,
+            "x1": -4,
+            "y1": 7,
+            "z1": 6,
+            "color": "hearth",
+            "emit": 1.15,
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 5,
+            "z0": -4,
+            "x1": -7,
+            "y1": 7,
+            "z1": -1,
+            "color": "hearth",
+            "emit": 0.95,
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 2,
+            "z0": 8,
+            "x1": -5,
+            "y1": 9,
+            "z1": 9,
+            "color": "logDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 9,
+            "z0": 6,
+            "x1": 7,
+            "y1": 10,
+            "z1": 10,
+            "color": "shingle"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 8,
+            "z0": 9,
+            "x1": 4,
+            "y1": 9,
+            "z1": 10,
+            "color": "hide"
+          },
+          {
+            "op": "roofGable",
+            "x0": -9,
+            "yBase": 10,
+            "z0": -10,
+            "x1": 9,
+            "z1": 7,
+            "rise": 7,
+            "axis": "x",
+            "color": "shingle",
+            "trim": "shingleEdge"
+          },
+          {
+            "op": "box",
+            "x0": -10,
+            "y0": 1,
+            "z0": -5,
+            "x1": -7,
+            "y1": 12,
+            "z1": -1,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": -10,
+            "y0": 12,
+            "z0": -4,
+            "x1": -8,
+            "y1": 18,
+            "z1": -2,
+            "color": "stoneDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "z",
+            "cx": 9,
+            "cy": 1,
+            "z0": -7,
+            "z1": -2,
+            "radius": 1,
+            "color": "logDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "z",
+            "cx": 9,
+            "cy": 2,
+            "z0": -7,
+            "z1": -2,
+            "radius": 0.9,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 4,
+            "y0": 2,
+            "z0": 7,
+            "x1": 7,
+            "y1": 3,
+            "z1": 8,
+            "color": "logDark"
+          },
+          {
+            "op": "line",
+            "x0": 5,
+            "y0": 2,
+            "z0": 8,
+            "x1": 5,
+            "y1": 9,
+            "z1": 7,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": 4,
+            "y0": 8,
+            "z0": 6,
+            "x1": 6,
+            "y1": 10,
+            "z1": 8,
+            "color": "flintEdge"
+          },
+          {
+            "op": "line",
+            "x0": -5,
+            "y0": 2,
+            "z0": 8,
+            "x1": -5,
+            "y1": 8,
+            "z1": 7,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 7,
+            "z0": 6,
+            "x1": -4,
+            "y1": 9,
+            "z1": 8,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 2,
+            "z0": 1,
+            "x1": 10,
+            "y1": 7,
+            "z1": 2,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 2,
+            "z0": 4,
+            "x1": 10,
+            "y1": 7,
+            "z1": 5,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 6,
+            "z0": 1,
+            "x1": 10,
+            "y1": 7,
+            "z1": 5,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 3,
+            "z0": 2,
+            "x1": 10,
+            "y1": 6,
+            "z1": 4,
+            "color": "hideDark"
+          }
+        ],
+        "parts": [
+          {
+            "name": "chimneySmoke",
+            "kind": "bob",
+            "speed": 1.15,
+            "amp": 0.42,
+            "pivot": [
+              -9,
+              20.5,
+              -3
+            ],
+            "ops": [
+              {
+                "op": "sphere",
+                "cx": 0,
+                "cy": 0,
+                "cz": 0,
+                "rx": 1.1,
+                "ry": 0.9,
+                "rz": 1.1,
+                "color": "#cfd6df"
+              },
+              {
+                "op": "sphere",
+                "cx": 0.5,
+                "cy": 2,
+                "cz": -0.4,
+                "rx": 1.3,
+                "ry": 1,
+                "rz": 1.3,
+                "color": "#e5e9ef"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 2930,
+          "footprintX": 20,
+          "footprintZ": 20,
+          "maxY": 24
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0.35,
+        "activity": "Hunters stoking the timber lodge hearth",
+        "statusLine": "Stone hearth crackling inside the hunter timber lodge"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071137581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-hearth-cabin",
+      "name": "Cedar Hearth Cabin",
+      "description": "Small cedar-timber hunter cottage beside the plunge pool bend, warmed by a stone fireplace with a rock axe resting in a splitting stump.",
+      "category": "building",
+      "scaleClass": "large",
+      "x": 1,
+      "z": -21,
+      "yaw": -0.25,
+      "blueprint": {
+        "version": 1,
+        "name": "Cedar Hearth Cabin",
+        "description": "Small cedar-timber hunter cottage beside the plunge pool bend, warmed by a stone fireplace with a rock axe resting in a splitting stump.",
+        "category": "building",
+        "scaleClass": "large",
+        "palette": {
+          "cedar": "#8c5432",
+          "cedarDark": "#5e361e",
+          "plank": "#c79258",
+          "thatch": "#b59150",
+          "thatchShade": "#8f6f39",
+          "stone": "#767b82",
+          "amberGlow": "#ffb448",
+          "flint": "#9ba6b2",
+          "stump": "#6e4628",
+          "hide": "#d1a671"
+        },
+        "ops": [
+          {
+            "op": "hollowBox",
+            "x0": -7,
+            "y0": 1,
+            "z0": -6,
+            "x1": 7,
+            "y1": 8,
+            "z1": 6,
+            "wall": 1,
+            "color": "cedar",
+            "trim": "cedarDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 1,
+            "z0": 5,
+            "x1": 2,
+            "y1": 6,
+            "z1": 7
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 3,
+            "z0": 5,
+            "x1": -3,
+            "y1": 5,
+            "z1": 6,
+            "color": "amberGlow",
+            "emit": 1.1,
+            "mirrorX": true
+          },
+          {
+            "op": "roofGable",
+            "x0": -8,
+            "yBase": 8,
+            "z0": -7,
+            "x1": 8,
+            "z1": 7,
+            "rise": 7,
+            "axis": "z",
+            "color": "thatch",
+            "trim": "thatchShade"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -8,
+            "x1": 2,
+            "y1": 15,
+            "z1": -5,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 1,
+            "z0": 8,
+            "x1": -5,
+            "y1": 7,
+            "z1": 9,
+            "color": "cedarDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 7,
+            "z0": 6,
+            "x1": 7,
+            "y1": 8,
+            "z1": 9,
+            "color": "cedarDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "y",
+            "cx": 7,
+            "y0": 1,
+            "y1": 2,
+            "cz": 7,
+            "radius": 1.6,
+            "color": "stump"
+          },
+          {
+            "op": "box",
+            "x0": 6,
+            "y0": 2,
+            "z0": 7,
+            "x1": 8,
+            "y1": 4,
+            "z1": 8,
+            "color": "flint"
+          },
+          {
+            "op": "line",
+            "x0": 7,
+            "y0": 3,
+            "z0": 7,
+            "x1": 9,
+            "y1": 6,
+            "z1": 8,
+            "radius": 0.45,
+            "color": "plank"
+          },
+          {
+            "op": "cylinder",
+            "axis": "x",
+            "x0": -6,
+            "x1": -2,
+            "cy": 1,
+            "cz": 7,
+            "radius": 0.9,
+            "color": "hide"
+          }
+        ],
+        "parts": [
+          {
+            "name": "porchLantern",
+            "kind": "swingZ",
+            "speed": 1.4,
+            "amp": 0.14,
+            "pivot": [
+              0,
+              7,
+              8.5
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "cedarDark"
+              },
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -3,
+                "z0": 0,
+                "x1": 1,
+                "y1": -2,
+                "z1": 1,
+                "color": "amberGlow",
+                "emit": 1.4
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 1592,
+          "footprintX": 18,
+          "footprintZ": 18,
+          "maxY": 15
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": -0.25,
+        "activity": "Chopping firewood beside the cedar cabin",
+        "statusLine": "A rock axe gleams on the cedar splitting stump out front"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071187581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-toolmaker-shed",
+      "name": "Flint & Toolmaker Shed",
+      "description": "Open-timber hunter craft shed where villagers knap flint arrowheads, lash rock axes, and sharpen stone pickaxes on a spinning sandstone wheel.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": -25,
+      "z": 4,
+      "yaw": 0.95,
+      "blueprint": {
+        "version": 1,
+        "name": "Flint & Toolmaker Shed",
+        "description": "Open-timber hunter craft shed where villagers knap flint arrowheads, lash rock axes, and sharpen stone pickaxes on a spinning sandstone wheel.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "timber": "#8c5b34",
+          "timberDark": "#5b381f",
+          "plank": "#c4935e",
+          "slate": "#6b737d",
+          "flint": "#9fb0bd",
+          "flintBright": "#d6e0e8",
+          "sandstone": "#d1ba8c",
+          "leather": "#7a4728",
+          "embers": "#ff8c38"
+        },
+        "ops": [
+          {
+            "op": "pillars",
+            "x0": -8,
+            "y0": 0,
+            "z0": -6,
+            "x1": 8,
+            "y1": 8,
+            "z1": 7,
+            "color": "timberDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 0,
+            "z0": -6,
+            "x1": 8,
+            "y1": 6,
+            "z1": -5,
+            "color": "timber"
+          },
+          {
+            "op": "roofGable",
+            "x0": -9,
+            "yBase": 8,
+            "z0": -7,
+            "x1": 9,
+            "z1": 8,
+            "rise": 5,
+            "axis": "x",
+            "color": "timberDark",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 0,
+            "z0": -4,
+            "x1": 4,
+            "y1": 2,
+            "z1": -1,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 2,
+            "z0": -3,
+            "x1": -1,
+            "y1": 3,
+            "z1": -2,
+            "color": "timber"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -4,
+            "x1": 0,
+            "y1": 3,
+            "z1": -1,
+            "color": "flintBright"
+          },
+          {
+            "op": "box",
+            "x0": 1,
+            "y0": 2,
+            "z0": -3,
+            "x1": 4,
+            "y1": 3,
+            "z1": -2,
+            "color": "leather"
+          },
+          {
+            "op": "box",
+            "x0": 2,
+            "y0": 2,
+            "z0": -4,
+            "x1": 3,
+            "y1": 3,
+            "z1": 0,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 0,
+            "z0": 2,
+            "x1": 7,
+            "y1": 1,
+            "z1": 5,
+            "color": "timberDark"
+          },
+          {
+            "op": "line",
+            "x0": 6,
+            "y0": 0,
+            "z0": 3,
+            "x1": 6,
+            "y1": 7,
+            "z1": 3,
+            "radius": 0.4,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 6,
+            "z0": 2,
+            "x1": 7,
+            "y1": 8,
+            "z1": 4,
+            "color": "flintBright"
+          },
+          {
+            "op": "line",
+            "x0": 6,
+            "y0": 0,
+            "z0": 5,
+            "x1": 6,
+            "y1": 7,
+            "z1": 5,
+            "radius": 0.4,
+            "color": "timber"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 6,
+            "z0": 4,
+            "x1": 7,
+            "y1": 7,
+            "z1": 6,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": 3,
+            "x1": -3,
+            "y1": 3,
+            "z1": 5,
+            "color": "timberDark"
+          }
+        ],
+        "parts": [
+          {
+            "name": "sharpeningWheel",
+            "kind": "spinX",
+            "speed": 1.6,
+            "pivot": [
+              -4.5,
+              5.5,
+              4
+            ],
+            "ops": [
+              {
+                "op": "cylinder",
+                "axis": "x",
+                "x0": -2,
+                "x1": 0,
+                "cy": 0,
+                "cz": 0,
+                "radius": 1.8,
+                "color": "sandstone"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 1246,
+          "footprintX": 18,
+          "footprintZ": 15,
+          "maxY": 13
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0.95,
+        "activity": "Knapping flint points & stone pickaxes",
+        "statusLine": "Stone pickaxes and flint blades laid across the workbench"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071237581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-smokehouse-cabin",
+      "name": "Smokehouse & Hide Hut",
+      "description": "Small wooden smokehouse cabin where hunters cure provisions over glowing birch embers and dry tanned hides on cedar frames.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": 3.5,
+      "z": 17.8,
+      "yaw": 2.85,
+      "blueprint": {
+        "version": 1,
+        "name": "Smokehouse & Hide Hut",
+        "description": "Small wooden smokehouse cabin where hunters cure provisions over glowing birch embers and dry tanned hides on cedar frames.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "log": "#7e502f",
+          "logDark": "#54321a",
+          "plank": "#be8a52",
+          "roof": "#4f3724",
+          "stone": "#71767d",
+          "hideTan": "#d3a16a",
+          "hideRusset": "#a6643a",
+          "ember": "#ff7c2e",
+          "smoke": "#dfe4ea"
+        },
+        "ops": [
+          {
+            "op": "hollowBox",
+            "x0": -6,
+            "y0": 0,
+            "z0": -5,
+            "x1": 6,
+            "y1": 7,
+            "z1": 5,
+            "wall": 1,
+            "color": "log",
+            "trim": "logDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 0,
+            "z0": 4,
+            "x1": 2,
+            "y1": 5,
+            "z1": 6
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -1,
+            "x1": 1,
+            "y1": 1,
+            "z1": 1,
+            "color": "ember",
+            "emit": 1.45
+          },
+          {
+            "op": "roofGable",
+            "x0": -7,
+            "yBase": 7,
+            "z0": -6,
+            "x1": 7,
+            "z1": 6,
+            "rise": 5,
+            "axis": "x",
+            "color": "roof",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 10,
+            "z0": -1,
+            "x1": 1,
+            "y1": 13,
+            "z1": 1,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": -2,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": 3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 4,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 1,
+            "z0": -2,
+            "x1": 8,
+            "y1": 4,
+            "z1": 3,
+            "color": "hideTan"
+          }
+        ],
+        "parts": [
+          {
+            "name": "smokePuff",
+            "kind": "bob",
+            "speed": 1,
+            "amp": 0.45,
+            "pivot": [
+              0,
+              15,
+              0
+            ],
+            "ops": [
+              {
+                "op": "sphere",
+                "cx": 0,
+                "cy": 0,
+                "cz": 0,
+                "rx": 1.2,
+                "ry": 0.9,
+                "rz": 1.2,
+                "color": "smoke"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 942,
+          "footprintX": 15,
+          "footprintZ": 12,
+          "maxY": 16
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 2.85,
+        "activity": "Curing hides over birchwood smoke",
+        "statusLine": "Sweet birch smoke drifting above the hide-drying racks"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071287581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-valley-campfire",
+      "name": "Tribal Hearth & Axe Stump",
+      "description": "Community campfire ring in the heart of the valley with a hanging cooking kettle, split log seats, and a rock axe embedded in a pine chopping block.",
+      "category": "prop",
+      "scaleClass": "medium",
+      "x": -4,
+      "z": -3,
+      "yaw": 0,
+      "blueprint": {
+        "version": 1,
+        "name": "Tribal Hearth & Axe Stump",
+        "description": "Community campfire ring in the heart of the valley with a hanging cooking kettle, split log seats, and a rock axe embedded in a pine chopping block.",
+        "category": "prop",
+        "scaleClass": "medium",
+        "palette": {
+          "stone": "#6e747d",
+          "stoneDark": "#4f545c",
+          "log": "#7a4c2a",
+          "plank": "#ba854d",
+          "ashWood": "#d4a66e",
+          "charcoal": "#2c2826",
+          "fire": "#ff7b24",
+          "amber": "#ffc64a",
+          "ironPot": "#3a3d42",
+          "flint": "#b8c4d0"
+        },
+        "ops": [
+          {
+            "op": "ring",
+            "axis": "y",
+            "cx": -2,
+            "y0": 0,
+            "y1": 2,
+            "cz": 1,
+            "outerR": 4.5,
+            "innerR": 2.6,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 0,
+            "z0": -1,
+            "x1": 0,
+            "y1": 1,
+            "z1": 3,
+            "color": "charcoal"
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 1,
+            "z0": 0,
+            "x1": 1,
+            "y1": 2,
+            "z1": 2,
+            "color": "log"
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 1,
+            "z0": -2,
+            "x1": -1,
+            "y1": 2,
+            "z1": 4,
+            "color": "log"
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 2,
+            "z0": 0,
+            "x1": -1,
+            "y1": 4,
+            "z1": 2,
+            "color": "fire",
+            "emit": 1.75
+          },
+          {
+            "op": "line",
+            "x0": -6,
+            "y0": 0,
+            "z0": -3,
+            "x1": -2,
+            "y1": 10,
+            "z1": 1,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "line",
+            "x0": 2,
+            "y0": 0,
+            "z0": -3,
+            "x1": -2,
+            "y1": 10,
+            "z1": 1,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "line",
+            "x0": -2,
+            "y0": 0,
+            "z0": 6,
+            "x1": -2,
+            "y1": 10,
+            "z1": 1,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "sphere",
+            "cx": -2,
+            "cy": 5.5,
+            "cz": 1,
+            "rx": 1.7,
+            "ry": 1.5,
+            "rz": 1.7,
+            "color": "ironPot"
+          },
+          {
+            "op": "cylinder",
+            "axis": "z",
+            "cx": -9,
+            "cy": 1,
+            "z0": -3,
+            "z1": 5,
+            "radius": 1.2,
+            "color": "plank"
+          },
+          {
+            "op": "cylinder",
+            "axis": "x",
+            "x0": -6,
+            "x1": 2,
+            "cy": 1,
+            "cz": -6,
+            "radius": 1.2,
+            "color": "plank"
+          },
+          {
+            "op": "cylinder",
+            "axis": "y",
+            "cx": 5,
+            "y0": 0,
+            "y1": 4,
+            "cz": 4,
+            "radius": 2,
+            "color": "log"
+          },
+          {
+            "op": "cylinder",
+            "axis": "y",
+            "cx": 5,
+            "y0": 3,
+            "y1": 4,
+            "cz": 4,
+            "radius": 1.7,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 4,
+            "y0": 4,
+            "z0": 3,
+            "x1": 6,
+            "y1": 6,
+            "z1": 5,
+            "color": "flint"
+          },
+          {
+            "op": "line",
+            "x0": 5,
+            "y0": 5,
+            "z0": 4,
+            "x1": 8,
+            "y1": 9,
+            "z1": 6,
+            "radius": 0.45,
+            "color": "ashWood"
+          }
+        ],
+        "parts": [
+          {
+            "name": "campfireFlames",
+            "kind": "bob",
+            "speed": 2.8,
+            "amp": 0.35,
+            "pivot": [
+              -2,
+              3.6,
+              -2.5
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 0,
+                "z0": -1,
+                "x1": 1,
+                "y1": 2,
+                "z1": 1,
+                "color": "amber",
+                "emit": 1.85
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 304,
+          "footprintX": 19,
+          "footprintZ": 14,
+          "maxY": 11
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0,
+        "activity": "Crackling timber campfire & rock axe stump",
+        "statusLine": "Hunters gather around the central fire & rock axe stump"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071337581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-chicken-coop",
+      "name": "Protected Chicken Coop",
+      "description": "Elevated timber slat chicken house inside a sturdy community-built wooden protection fence keeping the flock safe from wild boars.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": -15.6,
+      "z": 18.2,
+      "yaw": 0,
+      "blueprint": {
+        "version": 1,
+        "name": "Protected Chicken Coop",
+        "description": "Elevated timber slat chicken house inside a sturdy community-built wooden protection fence keeping the flock safe from wild boars.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "coopWood": "#b8824c",
+          "coopDark": "#7a4c28",
+          "shingle": "#593d26",
+          "straw": "#ebd078",
+          "nest": "#cfa452",
+          "latch": "#3f444c"
+        },
+        "ops": [
+          {
+            "op": "pillars",
+            "x0": -8,
+            "y0": 0,
+            "z0": -6,
+            "x1": 4,
+            "y1": 3,
+            "z1": 6,
+            "color": "coopDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 3,
+            "z0": -6,
+            "x1": 4,
+            "y1": 4,
+            "z1": 6,
+            "color": "coopDark"
+          },
+          {
+            "op": "hollowBox",
+            "x0": -8,
+            "y0": 4,
+            "z0": -6,
+            "x1": 4,
+            "y1": 10,
+            "z1": 6,
+            "wall": 1,
+            "color": "coopWood",
+            "trim": "coopDark"
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 4,
+            "z0": -8,
+            "x1": 3,
+            "y1": 7,
+            "z1": -6,
+            "color": "coopWood"
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 7,
+            "z0": -8,
+            "x1": 3,
+            "y1": 8,
+            "z1": -6,
+            "color": "shingle"
+          },
+          {
+            "op": "clear",
+            "x0": 2,
+            "y0": 4,
+            "z0": -2,
+            "x1": 5,
+            "y1": 8,
+            "z1": 2
+          },
+          {
+            "op": "stairs",
+            "x0": 4,
+            "y0": 0,
+            "z0": -2,
+            "steps": 3,
+            "width": 4,
+            "dir": "+x",
+            "color": "coopDark"
+          },
+          {
+            "op": "box",
+            "x0": 6,
+            "y0": 0,
+            "z0": 3,
+            "x1": 9,
+            "y1": 1,
+            "z1": 7,
+            "color": "straw"
+          },
+          {
+            "op": "box",
+            "x0": 6,
+            "y0": 0,
+            "z0": -6,
+            "x1": 9,
+            "y1": 2,
+            "z1": -4,
+            "color": "coopDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 1,
+            "z0": -5,
+            "x1": 8,
+            "y1": 2,
+            "z1": -4,
+            "color": "nest"
+          },
+          {
+            "op": "roofGable",
+            "x0": -9,
+            "yBase": 10,
+            "z0": -7,
+            "x1": 5,
+            "z1": 7,
+            "rise": 5,
+            "axis": "z",
+            "color": "shingle",
+            "trim": "coopDark"
+          }
+        ],
+        "parts": [],
+        "stats": {
+          "voxels": 1328,
+          "footprintX": 18,
+          "footprintZ": 15,
+          "maxY": 15
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0,
+        "activity": "Protected timber coop inside the valley fence",
+        "statusLine": "Community wooden fence keeps the flock cozy & safe"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071387581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-coop-hen-1",
+      "name": "Dottie Jr. (Russet Coop Hen)",
+      "description": "Plump brown hen pecking grain inside the fenced coop yard.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": -9.4,
+      "z": 16,
+      "yaw": 1.4,
+      "blueprint": {
+        "version": 1,
+        "name": "Russet Coop Hen",
+        "description": "Plump brown hen pecking grain inside the fenced coop yard.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "body": "#b86535",
+          "wing": "#8e4722",
+          "tail": "#632e15",
+          "comb": "#e04238",
+          "beak": "#f5b832",
+          "eye": "#1a1c22",
+          "leg": "#e59a38"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -3,
+            "x1": 2,
+            "y1": 6,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": -5,
+            "x1": 1,
+            "y1": 8,
+            "z1": -2,
+            "color": "tail"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": 2,
+            "x1": 1,
+            "y1": 9,
+            "z1": 4,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 9,
+            "z0": 2,
+            "x1": 1,
+            "y1": 11,
+            "z1": 4,
+            "color": "comb"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 6,
+            "z0": 4,
+            "x1": 1,
+            "y1": 7,
+            "z1": 6,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "pivot": [
+              -2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "phase": 3.14,
+            "pivot": [
+              2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": -2,
+                "x1": 1,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "leftLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "pivot": [
+              -4,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          },
+          {
+            "name": "rightLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "phase": 3.14,
+            "pivot": [
+              3,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 160,
+          "footprintX": 8,
+          "footprintZ": 11,
+          "maxY": 11
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "hop",
+        "speed": 1.45,
+        "homeX": -9.8,
+        "homeZ": 18,
+        "radius": 3.5,
+        "targets": [
+          [
+            -9.4,
+            15.8
+          ],
+          [
+            -8,
+            21.8
+          ],
+          [
+            -11.2,
+            22.4
+          ],
+          [
+            -10.6,
+            14.4
+          ]
+        ],
+        "statusLine": "Pecking grain safely inside the fenced chicken coop"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071437581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-coop-rooster",
+      "name": "Sunny (Valley Rooster)",
+      "description": "Proud white-and-gold rooster standing guard over the chicken coop.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": -10.8,
+      "z": 20.6,
+      "yaw": 0.4,
+      "blueprint": {
+        "version": 1,
+        "name": "Valley Rooster",
+        "description": "Proud white-and-gold rooster standing guard over the chicken coop.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "body": "#f7f2e6",
+          "wing": "#e3b64b",
+          "tail": "#336b5b",
+          "comb": "#e04238",
+          "beak": "#f5b832",
+          "eye": "#1a1c22",
+          "leg": "#e59a38"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -3,
+            "x1": 2,
+            "y1": 6,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": -5,
+            "x1": 1,
+            "y1": 8,
+            "z1": -2,
+            "color": "tail"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": 2,
+            "x1": 1,
+            "y1": 9,
+            "z1": 4,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 9,
+            "z0": 2,
+            "x1": 1,
+            "y1": 11,
+            "z1": 4,
+            "color": "comb"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 6,
+            "z0": 4,
+            "x1": 1,
+            "y1": 7,
+            "z1": 6,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "pivot": [
+              -2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "phase": 3.14,
+            "pivot": [
+              2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": -2,
+                "x1": 1,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "leftLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "pivot": [
+              -4,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          },
+          {
+            "name": "rightLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "phase": 3.14,
+            "pivot": [
+              3,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 160,
+          "footprintX": 8,
+          "footprintZ": 11,
+          "maxY": 11
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "walk",
+        "speed": 1.55,
+        "homeX": -10.5,
+        "homeZ": 19,
+        "radius": 4,
+        "targets": [
+          [
+            -10.8,
+            20.6
+          ],
+          [
+            -8.4,
+            15
+          ],
+          [
+            -14.2,
+            22.8
+          ],
+          [
+            -8.6,
+            22.6
+          ]
+        ],
+        "statusLine": "Strutting guard inside the community coop fence"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071457581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-coop-hen-2",
+      "name": "Feathers (Speckled Hen)",
+      "description": "Cream-feathered hen scratching straw safely inside the wooden fence.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": -12,
+      "z": 14.3,
+      "yaw": -0.9,
+      "blueprint": {
+        "version": 1,
+        "name": "Speckled Hen",
+        "description": "Cream-feathered hen scratching straw safely inside the wooden fence.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "body": "#e5cfa3",
+          "wing": "#bf9b63",
+          "tail": "#8c693a",
+          "comb": "#e04238",
+          "beak": "#f5b832",
+          "eye": "#1a1c22",
+          "leg": "#e59a38"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -3,
+            "x1": 2,
+            "y1": 6,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": -5,
+            "x1": 1,
+            "y1": 8,
+            "z1": -2,
+            "color": "tail"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": 2,
+            "x1": 1,
+            "y1": 9,
+            "z1": 4,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 9,
+            "z0": 2,
+            "x1": 1,
+            "y1": 11,
+            "z1": 4,
+            "color": "comb"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 6,
+            "z0": 4,
+            "x1": 1,
+            "y1": 7,
+            "z1": 6,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "pivot": [
+              -2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 3.4,
+            "amp": 0.35,
+            "phase": 3.14,
+            "pivot": [
+              2.5,
+              4.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": -2,
+                "x1": 1,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              }
+            ]
+          },
+          {
+            "name": "leftLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "pivot": [
+              -4,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          },
+          {
+            "name": "rightLeg",
+            "kind": "swingX",
+            "speed": 3.6,
+            "amp": 0.4,
+            "phase": 3.14,
+            "pivot": [
+              3,
+              2,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "leg"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 160,
+          "footprintX": 8,
+          "footprintZ": 11,
+          "maxY": 11
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "hop",
+        "speed": 1.35,
+        "homeX": -13.5,
+        "homeZ": 14.4,
+        "radius": 3.5,
+        "targets": [
+          [
+            -12,
+            14.3
+          ],
+          [
+            -18.6,
+            14.2
+          ],
+          [
+            -18.4,
+            22.4
+          ],
+          [
+            -9.8,
+            14.2
+          ]
+        ],
+        "statusLine": "Scratching straw near the coop gate"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071477581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-boar-east",
+      "name": "Rumble (Wild Forest Boar)",
+      "description": "Stocky dark-bristled wild boar with curved ivory tusks foraging among pine roots on the forest hills.",
+      "category": "creature",
+      "scaleClass": "medium",
+      "x": 44,
+      "z": 14,
+      "yaw": 0.7,
+      "blueprint": {
+        "version": 1,
+        "name": "Wild Forest Boar",
+        "description": "Stocky dark-bristled wild boar with curved ivory tusks foraging among pine roots on the forest hills.",
+        "category": "creature",
+        "scaleClass": "medium",
+        "palette": {
+          "fur": "#4a3225",
+          "furDark": "#2f1f16",
+          "mane": "#6b4a36",
+          "snout": "#a87066",
+          "tusk": "#f7f3e8",
+          "hoof": "#211e1d",
+          "eye": "#18181b"
+        },
+        "ops": [
+          {
+            "op": "roundedBox",
+            "x0": -3,
+            "y0": 2,
+            "z0": -7,
+            "x1": 3,
+            "y1": 7,
+            "z1": 2,
+            "radius": 1.4,
+            "color": "fur"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 7,
+            "z0": -5,
+            "x1": 1,
+            "y1": 8,
+            "z1": 2,
+            "color": "mane"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 3,
+            "z0": 1,
+            "x1": 2,
+            "y1": 7,
+            "z1": 5,
+            "color": "furDark"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 3,
+            "z0": 5,
+            "x1": 1,
+            "y1": 5,
+            "z1": 7,
+            "color": "snout"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 3,
+            "z0": 5,
+            "x1": -1,
+            "y1": 5,
+            "z1": 6,
+            "color": "tusk",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 7,
+            "z0": 2,
+            "x1": -1,
+            "y1": 8,
+            "z1": 3,
+            "color": "fur",
+            "mirrorX": true
+          }
+        ],
+        "parts": [
+          {
+            "name": "frontLeftLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "pivot": [
+              -4,
+              2,
+              1
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "frontRightLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "phase": 3.14,
+            "pivot": [
+              4,
+              2,
+              1
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "backLeftLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "phase": 3.14,
+            "pivot": [
+              -4,
+              2,
+              -6
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "backRightLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "pivot": [
+              4,
+              2,
+              -6
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 370,
+          "footprintX": 10,
+          "footprintZ": 14,
+          "maxY": 8
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "walk",
+        "speed": 2.35,
+        "homeX": 49,
+        "homeZ": 16,
+        "radius": 16,
+        "targets": [
+          [
+            44,
+            14
+          ],
+          [
+            55,
+            5
+          ],
+          [
+            63,
+            21
+          ],
+          [
+            51,
+            32
+          ],
+          [
+            38,
+            24
+          ]
+        ],
+        "statusLine": "Rooting under pine needles on the East Forest Hill"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071537581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-boar-west",
+      "name": "Rooter (Wild Forest Boar)",
+      "description": "Stocky dark-bristled wild boar with curved ivory tusks foraging among pine roots on the forest hills.",
+      "category": "creature",
+      "scaleClass": "medium",
+      "x": -52,
+      "z": 10,
+      "yaw": -0.8,
+      "blueprint": {
+        "version": 1,
+        "name": "Wild Forest Boar",
+        "description": "Stocky dark-bristled wild boar with curved ivory tusks foraging among pine roots on the forest hills.",
+        "category": "creature",
+        "scaleClass": "medium",
+        "palette": {
+          "fur": "#4a3225",
+          "furDark": "#2f1f16",
+          "mane": "#6b4a36",
+          "snout": "#a87066",
+          "tusk": "#f7f3e8",
+          "hoof": "#211e1d",
+          "eye": "#18181b"
+        },
+        "ops": [
+          {
+            "op": "roundedBox",
+            "x0": -3,
+            "y0": 2,
+            "z0": -7,
+            "x1": 3,
+            "y1": 7,
+            "z1": 2,
+            "radius": 1.4,
+            "color": "fur"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 7,
+            "z0": -5,
+            "x1": 1,
+            "y1": 8,
+            "z1": 2,
+            "color": "mane"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 3,
+            "z0": 1,
+            "x1": 2,
+            "y1": 7,
+            "z1": 5,
+            "color": "furDark"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 3,
+            "z0": 5,
+            "x1": 1,
+            "y1": 5,
+            "z1": 7,
+            "color": "snout"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 3,
+            "z0": 5,
+            "x1": -1,
+            "y1": 5,
+            "z1": 6,
+            "color": "tusk",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 7,
+            "z0": 2,
+            "x1": -1,
+            "y1": 8,
+            "z1": 3,
+            "color": "fur",
+            "mirrorX": true
+          }
+        ],
+        "parts": [
+          {
+            "name": "frontLeftLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "pivot": [
+              -4,
+              2,
+              1
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "frontRightLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "phase": 3.14,
+            "pivot": [
+              4,
+              2,
+              1
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "backLeftLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "phase": 3.14,
+            "pivot": [
+              -4,
+              2,
+              -6
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "backRightLeg",
+            "kind": "swingX",
+            "speed": 2.6,
+            "amp": 0.42,
+            "pivot": [
+              4,
+              2,
+              -6
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 370,
+          "footprintX": 10,
+          "footprintZ": 14,
+          "maxY": 8
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "walk",
+        "speed": 2.25,
+        "homeX": -56,
+        "homeZ": 14,
+        "radius": 15,
+        "targets": [
+          [
+            -52,
+            10
+          ],
+          [
+            -66,
+            3
+          ],
+          [
+            -71,
+            20
+          ],
+          [
+            -56,
+            30
+          ],
+          [
+            -44,
+            18
+          ]
+        ],
+        "statusLine": "Prowling along the West Pine Ridge outside village fences"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071557581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-squirrel-1",
+      "name": "Nutkin (Pine Forest Squirrel)",
+      "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": -35,
+      "z": -18,
+      "yaw": 0.4,
+      "blueprint": {
+        "version": 1,
+        "name": "Pine Forest Squirrel",
+        "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "fur": "#b55c2b",
+          "belly": "#eed3ad",
+          "tail": "#c96e36",
+          "tailTip": "#df9156",
+          "eye": "#16161b"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -2,
+            "x1": 1,
+            "y1": 3,
+            "z1": 2,
+            "color": "fur"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": 0,
+            "x1": 1,
+            "y1": 2,
+            "z1": 2,
+            "color": "belly"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 2,
+            "z0": 1,
+            "x1": 1,
+            "y1": 5,
+            "z1": 4,
+            "color": "fur"
+          }
+        ],
+        "parts": [
+          {
+            "name": "bushyTail",
+            "kind": "swingX",
+            "speed": 3.2,
+            "amp": 0.25,
+            "pivot": [
+              0,
+              2,
+              -2
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 0,
+                "z0": -3,
+                "x1": 1,
+                "y1": 5,
+                "z1": -1,
+                "color": "tail"
+              },
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 4,
+                "z0": -2,
+                "x1": 1,
+                "y1": 6,
+                "z1": 1,
+                "color": "tailTip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 70,
+          "footprintX": 2,
+          "footprintZ": 9,
+          "maxY": 8
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "hop",
+        "speed": 3.1,
+        "homeX": -39,
+        "homeZ": -17,
+        "radius": 11,
+        "targets": [
+          [
+            -35,
+            -18
+          ],
+          [
+            -42,
+            -25
+          ],
+          [
+            -47,
+            -14
+          ],
+          [
+            -38,
+            -8
+          ]
+        ],
+        "statusLine": "Scampering between pine trunks gathering cones"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071597581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-squirrel-2",
+      "name": "Scamper (Pine Forest Squirrel)",
+      "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": 32,
+      "z": -16,
+      "yaw": -1.1,
+      "blueprint": {
+        "version": 1,
+        "name": "Pine Forest Squirrel",
+        "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "fur": "#b55c2b",
+          "belly": "#eed3ad",
+          "tail": "#c96e36",
+          "tailTip": "#df9156",
+          "eye": "#16161b"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -2,
+            "x1": 1,
+            "y1": 3,
+            "z1": 2,
+            "color": "fur"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": 0,
+            "x1": 1,
+            "y1": 2,
+            "z1": 2,
+            "color": "belly"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 2,
+            "z0": 1,
+            "x1": 1,
+            "y1": 5,
+            "z1": 4,
+            "color": "fur"
+          }
+        ],
+        "parts": [
+          {
+            "name": "bushyTail",
+            "kind": "swingX",
+            "speed": 3.2,
+            "amp": 0.25,
+            "pivot": [
+              0,
+              2,
+              -2
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 0,
+                "z0": -3,
+                "x1": 1,
+                "y1": 5,
+                "z1": -1,
+                "color": "tail"
+              },
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 4,
+                "z0": -2,
+                "x1": 1,
+                "y1": 6,
+                "z1": 1,
+                "color": "tailTip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 70,
+          "footprintX": 2,
+          "footprintZ": 9,
+          "maxY": 8
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "hop",
+        "speed": 3,
+        "homeX": 37,
+        "homeZ": -15,
+        "radius": 10,
+        "targets": [
+          [
+            32,
+            -16
+          ],
+          [
+            42,
+            -23
+          ],
+          [
+            45,
+            -10
+          ],
+          [
+            34,
+            -6
+          ]
+        ],
+        "statusLine": "Hopping along mossy logs near the river bend"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071617581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-squirrel-3",
+      "name": "Rustle (Pine Forest Squirrel)",
+      "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+      "category": "creature",
+      "scaleClass": "small",
+      "x": -36,
+      "z": 36,
+      "yaw": 2.1,
+      "blueprint": {
+        "version": 1,
+        "name": "Pine Forest Squirrel",
+        "description": "Quick chestnut squirrel with a fluffy curled tail darting among pine trunks for pinecones and acorns.",
+        "category": "creature",
+        "scaleClass": "small",
+        "palette": {
+          "fur": "#b55c2b",
+          "belly": "#eed3ad",
+          "tail": "#c96e36",
+          "tailTip": "#df9156",
+          "eye": "#16161b"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -2,
+            "x1": 1,
+            "y1": 3,
+            "z1": 2,
+            "color": "fur"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": 0,
+            "x1": 1,
+            "y1": 2,
+            "z1": 2,
+            "color": "belly"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 2,
+            "z0": 1,
+            "x1": 1,
+            "y1": 5,
+            "z1": 4,
+            "color": "fur"
+          }
+        ],
+        "parts": [
+          {
+            "name": "bushyTail",
+            "kind": "swingX",
+            "speed": 3.2,
+            "amp": 0.25,
+            "pivot": [
+              0,
+              2,
+              -2
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 0,
+                "z0": -3,
+                "x1": 1,
+                "y1": 5,
+                "z1": -1,
+                "color": "tail"
+              },
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": 4,
+                "z0": -2,
+                "x1": 1,
+                "y1": 6,
+                "z1": 1,
+                "color": "tailTip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 70,
+          "footprintX": 2,
+          "footprintZ": 9,
+          "maxY": 8
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "hop",
+        "speed": 3.1,
+        "homeX": -36,
+        "homeZ": 42,
+        "radius": 11,
+        "targets": [
+          [
+            -36,
+            36
+          ],
+          [
+            -46,
+            48
+          ],
+          [
+            -33,
+            53
+          ],
+          [
+            -26,
+            40
+          ]
+        ],
+        "statusLine": "Dashing across fallen pine needles south of camp"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071637581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-river-stag",
+      "name": "Little Bambi (Woodland Stag)",
+      "description": "Gentle antlered deer grazing along the mossy east riverbank beneath the pine hill.",
+      "category": "creature",
+      "scaleClass": "medium",
+      "x": 33,
+      "z": -26,
+      "yaw": -0.6,
+      "blueprint": {
+        "version": 1,
+        "name": "Woodland Stag",
+        "description": "Gentle antlered deer grazing along the mossy east riverbank beneath the pine hill.",
+        "category": "creature",
+        "scaleClass": "medium",
+        "palette": {
+          "coat": "#9e6238",
+          "belly": "#d6b992",
+          "antler": "#e5d7be",
+          "hoof": "#2a2320",
+          "eye": "#18181b"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 5,
+            "z0": -5,
+            "x1": 2,
+            "y1": 9,
+            "z1": 4,
+            "color": "coat"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 5,
+            "z0": -4,
+            "x1": 1,
+            "y1": 6,
+            "z1": 3,
+            "color": "belly"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 8,
+            "z0": 2,
+            "x1": 1,
+            "y1": 13,
+            "z1": 4,
+            "color": "coat"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 11,
+            "z0": 3,
+            "x1": 1,
+            "y1": 14,
+            "z1": 7,
+            "color": "coat"
+          },
+          {
+            "op": "line",
+            "x0": -1,
+            "y0": 14,
+            "z0": 3,
+            "x1": -3,
+            "y1": 18,
+            "z1": 2,
+            "radius": 0.4,
+            "color": "antler",
+            "mirrorX": true
+          },
+          {
+            "op": "line",
+            "x0": -2,
+            "y0": 16,
+            "z0": 2,
+            "x1": -2,
+            "y1": 18,
+            "z1": 4,
+            "radius": 0.35,
+            "color": "antler",
+            "mirrorX": true
+          }
+        ],
+        "parts": [
+          {
+            "name": "flLeg",
+            "kind": "swingX",
+            "speed": 2,
+            "amp": 0.35,
+            "pivot": [
+              -3,
+              5,
+              3
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -5,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "frLeg",
+            "kind": "swingX",
+            "speed": 2,
+            "amp": 0.35,
+            "phase": 3.14,
+            "pivot": [
+              2,
+              5,
+              3
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -5,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "blLeg",
+            "kind": "swingX",
+            "speed": 2,
+            "amp": 0.35,
+            "phase": 3.14,
+            "pivot": [
+              -3,
+              5,
+              -4
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -5,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          },
+          {
+            "name": "brLeg",
+            "kind": "swingX",
+            "speed": 2,
+            "amp": 0.35,
+            "pivot": [
+              2,
+              5,
+              -4
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -5,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "hoof"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 217,
+          "footprintX": 7,
+          "footprintZ": 12,
+          "maxY": 19
+        }
+      },
+      "behavior": {
+        "type": "wander",
+        "style": "walk",
+        "speed": 1.85,
+        "homeX": 36,
+        "homeZ": -25,
+        "radius": 12,
+        "targets": [
+          [
+            33,
+            -26
+          ],
+          [
+            41,
+            -33
+          ],
+          [
+            45,
+            -18
+          ],
+          [
+            31,
+            -13
+          ]
+        ],
+        "statusLine": "Grazing calmly on clover beside the waterfall river"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071677581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-mountain-eagle",
+      "name": "Zephyr (Mountain Eagle)",
+      "description": "Broad-winged golden eagle soaring effortlessly on mountain thermals above the cliffs.",
+      "category": "aircraft",
+      "scaleClass": "medium",
+      "x": -16,
+      "z": -68,
+      "yaw": 0,
+      "blueprint": {
+        "version": 1,
+        "name": "Mountain Eagle",
+        "description": "Broad-winged golden eagle soaring effortlessly on mountain thermals above the cliffs.",
+        "category": "aircraft",
+        "scaleClass": "medium",
+        "palette": {
+          "body": "#573923",
+          "head": "#f2ece1",
+          "wing": "#472e1c",
+          "tip": "#2e1e12",
+          "beak": "#f0b238"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -3,
+            "x1": 1,
+            "y1": 2,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -6,
+            "x1": 2,
+            "y1": 2,
+            "z1": -3,
+            "color": "wing"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 1,
+            "z0": 3,
+            "x1": 1,
+            "y1": 3,
+            "z1": 5,
+            "color": "head"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 5,
+            "x1": 1,
+            "y1": 2,
+            "z1": 7,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "pivot": [
+              -1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": -9,
+                "y0": 0,
+                "z0": -2,
+                "x1": -6,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "phase": 3.14,
+            "pivot": [
+              1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": 0,
+                "z0": -2,
+                "x1": 6,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": 6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 9,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 112,
+          "footprintX": 21,
+          "footprintZ": 13,
+          "maxY": 3
+        }
+      },
+      "behavior": {
+        "type": "fly_circle",
+        "centerX": -16,
+        "centerZ": -68,
+        "radius": 28,
+        "altitude": 30,
+        "speed": 5.4,
+        "statusLine": "Circling high on mountain updrafts above the cliff cave"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071737581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-valley-eagle",
+      "name": "Horizon Jr. (Mountain Eagle)",
+      "description": "Broad-winged golden eagle soaring effortlessly on mountain thermals above the cliffs.",
+      "category": "aircraft",
+      "scaleClass": "medium",
+      "x": 12,
+      "z": -10,
+      "yaw": 1.4,
+      "blueprint": {
+        "version": 1,
+        "name": "Mountain Eagle",
+        "description": "Broad-winged golden eagle soaring effortlessly on mountain thermals above the cliffs.",
+        "category": "aircraft",
+        "scaleClass": "medium",
+        "palette": {
+          "body": "#573923",
+          "head": "#f2ece1",
+          "wing": "#472e1c",
+          "tip": "#2e1e12",
+          "beak": "#f0b238"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -3,
+            "x1": 1,
+            "y1": 2,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -6,
+            "x1": 2,
+            "y1": 2,
+            "z1": -3,
+            "color": "wing"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 1,
+            "z0": 3,
+            "x1": 1,
+            "y1": 3,
+            "z1": 5,
+            "color": "head"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 5,
+            "x1": 1,
+            "y1": 2,
+            "z1": 7,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "pivot": [
+              -1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": -9,
+                "y0": 0,
+                "z0": -2,
+                "x1": -6,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "phase": 3.14,
+            "pivot": [
+              1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": 0,
+                "z0": -2,
+                "x1": 6,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": 6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 9,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 112,
+          "footprintX": 21,
+          "footprintZ": 13,
+          "maxY": 3
+        }
+      },
+      "behavior": {
+        "type": "fly_circle",
+        "centerX": 12,
+        "centerZ": -10,
+        "radius": 34,
+        "altitude": 22,
+        "speed": 4.8,
+        "statusLine": "Gliding over the pine canopy & waterfall valley"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071757581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-coastal-seagull-1",
+      "name": "Beacon (Coastal Seagull)",
+      "description": "Crisp white-and-slate seagull riding the sea breeze above the river estuary and pine coastline.",
+      "category": "aircraft",
+      "scaleClass": "small",
+      "x": 28,
+      "z": 96,
+      "yaw": 0.5,
+      "blueprint": {
+        "version": 1,
+        "name": "Coastal Seagull",
+        "description": "Crisp white-and-slate seagull riding the sea breeze above the river estuary and pine coastline.",
+        "category": "aircraft",
+        "scaleClass": "small",
+        "palette": {
+          "body": "#f8f9fb",
+          "head": "#ffffff",
+          "wing": "#d4dce5",
+          "tip": "#4a5360",
+          "beak": "#f2a832"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -3,
+            "x1": 1,
+            "y1": 2,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -6,
+            "x1": 2,
+            "y1": 2,
+            "z1": -3,
+            "color": "wing"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 1,
+            "z0": 3,
+            "x1": 1,
+            "y1": 3,
+            "z1": 5,
+            "color": "head"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 5,
+            "x1": 1,
+            "y1": 2,
+            "z1": 7,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "pivot": [
+              -1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": -9,
+                "y0": 0,
+                "z0": -2,
+                "x1": -6,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "phase": 3.14,
+            "pivot": [
+              1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": 0,
+                "z0": -2,
+                "x1": 6,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": 6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 9,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 112,
+          "footprintX": 21,
+          "footprintZ": 13,
+          "maxY": 3
+        }
+      },
+      "behavior": {
+        "type": "fly_circle",
+        "centerX": 28,
+        "centerZ": 96,
+        "radius": 22,
+        "altitude": 13.5,
+        "speed": 4.4,
+        "statusLine": "Soaring above the sunlit river estuary"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071777581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-coastal-seagull-2",
+      "name": "Breeze (Coastal Seagull)",
+      "description": "Crisp white-and-slate seagull riding the sea breeze above the river estuary and pine coastline.",
+      "category": "aircraft",
+      "scaleClass": "small",
+      "x": -54,
+      "z": 86,
+      "yaw": 2.3,
+      "blueprint": {
+        "version": 1,
+        "name": "Coastal Seagull",
+        "description": "Crisp white-and-slate seagull riding the sea breeze above the river estuary and pine coastline.",
+        "category": "aircraft",
+        "scaleClass": "small",
+        "palette": {
+          "body": "#f8f9fb",
+          "head": "#ffffff",
+          "wing": "#d4dce5",
+          "tip": "#4a5360",
+          "beak": "#f2a832"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -3,
+            "x1": 1,
+            "y1": 2,
+            "z1": 3,
+            "color": "body"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -6,
+            "x1": 2,
+            "y1": 2,
+            "z1": -3,
+            "color": "wing"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 1,
+            "z0": 3,
+            "x1": 1,
+            "y1": 3,
+            "z1": 5,
+            "color": "head"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 5,
+            "x1": 1,
+            "y1": 2,
+            "z1": 7,
+            "color": "beak"
+          }
+        ],
+        "parts": [
+          {
+            "name": "leftWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "pivot": [
+              -1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": -6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 0,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": -9,
+                "y0": 0,
+                "z0": -2,
+                "x1": -6,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          },
+          {
+            "name": "rightWing",
+            "kind": "swingZ",
+            "speed": 2.4,
+            "amp": 0.38,
+            "phase": 3.14,
+            "pivot": [
+              1.5,
+              1.5,
+              0
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": 0,
+                "z0": -2,
+                "x1": 6,
+                "y1": 1,
+                "z1": 2,
+                "color": "wing"
+              },
+              {
+                "op": "box",
+                "x0": 6,
+                "y0": 0,
+                "z0": -2,
+                "x1": 9,
+                "y1": 1,
+                "z1": 1,
+                "color": "tip"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 112,
+          "footprintX": 21,
+          "footprintZ": 13,
+          "maxY": 3
+        }
+      },
+      "behavior": {
+        "type": "fly_circle",
+        "centerX": -54,
+        "centerZ": 86,
+        "radius": 24,
+        "altitude": 12.5,
+        "speed": 4.2,
+        "statusLine": "Wheeling along the pine-fringed southern cove"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071797581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-river-well",
+      "name": "Riverbank Stone Well",
+      "description": "Fieldstone water well fed by the river diversion spring, topped with a timber roof and oak bucket windlass.",
+      "category": "prop",
+      "scaleClass": "small",
+      "x": 10.5,
+      "z": 29.5,
+      "yaw": -0.4,
+      "blueprint": {
+        "version": 1,
+        "name": "Riverbank Stone Well",
+        "description": "Mossy stone well beside the river diversion fork with a hanging oak water bucket.",
+        "category": "prop",
+        "scaleClass": "small",
+        "palette": {
+          "stone": "#6e747c",
+          "stoneDark": "#4e535b",
+          "water": "#2d92c4",
+          "wood": "#7c4e2c",
+          "plank": "#b8824c",
+          "shingle": "#4a3321",
+          "rope": "#cfa86e"
+        },
+        "ops": [
+          {
+            "op": "ring",
+            "axis": "y",
+            "cx": 0,
+            "y0": 0,
+            "y1": 4,
+            "cz": 0,
+            "outerR": 3.6,
+            "innerR": 2.1,
+            "color": "stone"
+          },
+          {
+            "op": "ring",
+            "axis": "y",
+            "cx": 0,
+            "y0": 0,
+            "y1": 1,
+            "cz": 0,
+            "outerR": 4,
+            "innerR": 2.3,
+            "color": "stoneDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "y",
+            "cx": 0,
+            "y0": 1,
+            "y1": 2,
+            "cz": 0,
+            "radius": 2,
+            "color": "water"
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 4,
+            "z0": 0,
+            "x1": -2,
+            "y1": 10,
+            "z1": 1,
+            "color": "wood"
+          },
+          {
+            "op": "box",
+            "x0": 2,
+            "y0": 4,
+            "z0": 0,
+            "x1": 3,
+            "y1": 10,
+            "z1": 1,
+            "color": "wood"
+          },
+          {
+            "op": "roofGable",
+            "x0": -4,
+            "yBase": 10,
+            "z0": -3,
+            "x1": 4,
+            "z1": 4,
+            "rise": 3,
+            "axis": "x",
+            "color": "shingle",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 8,
+            "z0": 0,
+            "x1": 2,
+            "y1": 9,
+            "z1": 1,
+            "color": "plank"
+          }
+        ],
+        "parts": [
+          {
+            "name": "wellBucket",
+            "kind": "bob",
+            "speed": 1.4,
+            "amp": 0.25,
+            "pivot": [
+              0,
+              7.2,
+              1.5
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": 0,
+                "z0": 0,
+                "x1": 1,
+                "y1": 2,
+                "z1": 1,
+                "color": "rope"
+              },
+              {
+                "op": "box",
+                "x0": -1,
+                "y0": -2,
+                "z0": -1,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "wood"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 294,
+          "footprintX": 8,
+          "footprintZ": 8,
+          "maxY": 13
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": -0.4,
+        "activity": "Clear spring water drawn beside the river bend",
+        "statusLine": "Cold river spring water ripples inside the stone well"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071817581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-wild-shelter",
+      "name": "Trailside Timber Shelter",
+      "description": "Sturdy open-front A-frame timber shelter along the forest trail with dry firewood and warm shelter from storms.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": -12,
+      "z": 36,
+      "yaw": 0.25,
+      "blueprint": {
+        "version": 1,
+        "name": "Trailside Timber Shelter",
+        "description": "Open-timber A-frame trail shelter protecting travelers from snow, rain, and falling ice.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "log": "#7a4e2d",
+          "logDark": "#52321b",
+          "plank": "#ba854d",
+          "shingle": "#4a3321",
+          "stone": "#6e737b",
+          "ember": "#ff8c38"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": -5,
+            "x1": -5,
+            "y1": 6,
+            "z1": -4,
+            "color": "logDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": 4,
+            "x1": -5,
+            "y1": 6,
+            "z1": 5,
+            "color": "logDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": -5,
+            "x1": 6,
+            "y1": 5,
+            "z1": -4,
+            "color": "log"
+          },
+          {
+            "op": "roofGable",
+            "x0": -7,
+            "yBase": 6,
+            "z0": -6,
+            "x1": 7,
+            "z1": 6,
+            "rise": 5,
+            "axis": "x",
+            "color": "shingle",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": 0,
+            "x1": 1,
+            "y1": 1,
+            "z1": 2,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 1,
+            "x1": 1,
+            "y1": 2,
+            "z1": 2,
+            "color": "ember",
+            "emit": 1.4
+          }
+        ],
+        "parts": [],
+        "stats": {
+          "voxels": 639,
+          "footprintX": 14,
+          "footprintZ": 12,
+          "maxY": 11
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0.25,
+        "activity": "Dry timber awning ready for rain, snow, and storm shelter",
+        "statusLine": "A dry timber shelter along the forest trail"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071827581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-south-cabin-1",
+      "name": "Deepwood Timber House",
+      "description": "Warm pine log house nestled in the southern forest clearing beside the river diversion stream.",
+      "category": "building",
+      "scaleClass": "large",
+      "x": -27,
+      "z": 57,
+      "yaw": 0.55,
+      "blueprint": {
+        "version": 1,
+        "name": "Timber Hunter Lodge",
+        "description": "Hand-hewn pine log cabin in the sheltered valley with a stone hearth chimney, drying pelts, and wooden rack of rock axes and flint spears.",
+        "category": "building",
+        "scaleClass": "large",
+        "palette": {
+          "log": "#7a4e2d",
+          "logDark": "#5a371e",
+          "plank": "#b8824c",
+          "plankLight": "#cfa068",
+          "shingle": "#4a3321",
+          "shingleEdge": "#63462f",
+          "stone": "#6e737b",
+          "stoneDark": "#51555c",
+          "hearth": "#ffaa44",
+          "hide": "#c89862",
+          "hideDark": "#9c6d42",
+          "flint": "#9aa5b1",
+          "flintEdge": "#cdd6df",
+          "ashWood": "#cfa36c"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 1,
+            "z0": -9,
+            "x1": 8,
+            "y1": 2,
+            "z1": 6,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 1,
+            "z0": 6,
+            "x1": 7,
+            "y1": 2,
+            "z1": 10,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 1,
+            "z0": 6,
+            "x1": 6,
+            "y1": 2,
+            "z1": 9,
+            "color": "plankLight"
+          },
+          {
+            "op": "hollowBox",
+            "x0": -8,
+            "y0": 2,
+            "z0": -9,
+            "x1": 8,
+            "y1": 10,
+            "z1": 6,
+            "wall": 1,
+            "color": "log",
+            "trim": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 4,
+            "z0": -9,
+            "x1": 8,
+            "y1": 5,
+            "z1": 6,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 7,
+            "z0": -9,
+            "x1": 8,
+            "y1": 8,
+            "z1": 6,
+            "color": "logDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 2,
+            "z0": 4,
+            "x1": 2,
+            "y1": 8,
+            "z1": 7
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 2,
+            "z0": 5,
+            "x1": 1,
+            "y1": 7,
+            "z1": 6,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 5,
+            "z0": 5,
+            "x1": -4,
+            "y1": 7,
+            "z1": 6,
+            "color": "hearth",
+            "emit": 1.15,
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 5,
+            "z0": -4,
+            "x1": -7,
+            "y1": 7,
+            "z1": -1,
+            "color": "hearth",
+            "emit": 0.95,
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 2,
+            "z0": 8,
+            "x1": -5,
+            "y1": 9,
+            "z1": 9,
+            "color": "logDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 9,
+            "z0": 6,
+            "x1": 7,
+            "y1": 10,
+            "z1": 10,
+            "color": "shingle"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 8,
+            "z0": 9,
+            "x1": 4,
+            "y1": 9,
+            "z1": 10,
+            "color": "hide"
+          },
+          {
+            "op": "roofGable",
+            "x0": -9,
+            "yBase": 10,
+            "z0": -10,
+            "x1": 9,
+            "z1": 7,
+            "rise": 7,
+            "axis": "x",
+            "color": "shingle",
+            "trim": "shingleEdge"
+          },
+          {
+            "op": "box",
+            "x0": -10,
+            "y0": 1,
+            "z0": -5,
+            "x1": -7,
+            "y1": 12,
+            "z1": -1,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": -10,
+            "y0": 12,
+            "z0": -4,
+            "x1": -8,
+            "y1": 18,
+            "z1": -2,
+            "color": "stoneDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "z",
+            "cx": 9,
+            "cy": 1,
+            "z0": -7,
+            "z1": -2,
+            "radius": 1,
+            "color": "logDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "z",
+            "cx": 9,
+            "cy": 2,
+            "z0": -7,
+            "z1": -2,
+            "radius": 0.9,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 4,
+            "y0": 2,
+            "z0": 7,
+            "x1": 7,
+            "y1": 3,
+            "z1": 8,
+            "color": "logDark"
+          },
+          {
+            "op": "line",
+            "x0": 5,
+            "y0": 2,
+            "z0": 8,
+            "x1": 5,
+            "y1": 9,
+            "z1": 7,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": 4,
+            "y0": 8,
+            "z0": 6,
+            "x1": 6,
+            "y1": 10,
+            "z1": 8,
+            "color": "flintEdge"
+          },
+          {
+            "op": "line",
+            "x0": -5,
+            "y0": 2,
+            "z0": 8,
+            "x1": -5,
+            "y1": 8,
+            "z1": 7,
+            "radius": 0.4,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 7,
+            "z0": 6,
+            "x1": -4,
+            "y1": 9,
+            "z1": 8,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 2,
+            "z0": 1,
+            "x1": 10,
+            "y1": 7,
+            "z1": 2,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 2,
+            "z0": 4,
+            "x1": 10,
+            "y1": 7,
+            "z1": 5,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 6,
+            "z0": 1,
+            "x1": 10,
+            "y1": 7,
+            "z1": 5,
+            "color": "ashWood"
+          },
+          {
+            "op": "box",
+            "x0": 9,
+            "y0": 3,
+            "z0": 2,
+            "x1": 10,
+            "y1": 6,
+            "z1": 4,
+            "color": "hideDark"
+          }
+        ],
+        "parts": [
+          {
+            "name": "chimneySmoke",
+            "kind": "bob",
+            "speed": 1.15,
+            "amp": 0.42,
+            "pivot": [
+              -9,
+              20.5,
+              -3
+            ],
+            "ops": [
+              {
+                "op": "sphere",
+                "cx": 0,
+                "cy": 0,
+                "cz": 0,
+                "rx": 1.1,
+                "ry": 0.9,
+                "rz": 1.1,
+                "color": "#cfd6df"
+              },
+              {
+                "op": "sphere",
+                "cx": 0.5,
+                "cy": 2,
+                "cz": -0.4,
+                "rx": 1.3,
+                "ry": 1,
+                "rz": 1.3,
+                "color": "#e5e9ef"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 2930,
+          "footprintX": 20,
+          "footprintZ": 20,
+          "maxY": 24
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0.55,
+        "activity": "Southern forest villagers tending hearth fires by the stream",
+        "statusLine": "Lantern glow & pine smoke rising from Deepwood Timber House"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071837581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-south-cabin-2",
+      "name": "Brookside Forest Cabin",
+      "description": "Cedar-shingled cottage sitting right beside the southern river diversion channel.",
+      "category": "building",
+      "scaleClass": "large",
+      "x": -21,
+      "z": 71,
+      "yaw": 1.85,
+      "blueprint": {
+        "version": 1,
+        "name": "Cedar Hearth Cabin",
+        "description": "Small cedar-timber hunter cottage beside the plunge pool bend, warmed by a stone fireplace with a rock axe resting in a splitting stump.",
+        "category": "building",
+        "scaleClass": "large",
+        "palette": {
+          "cedar": "#8c5432",
+          "cedarDark": "#5e361e",
+          "plank": "#c79258",
+          "thatch": "#b59150",
+          "thatchShade": "#8f6f39",
+          "stone": "#767b82",
+          "amberGlow": "#ffb448",
+          "flint": "#9ba6b2",
+          "stump": "#6e4628",
+          "hide": "#d1a671"
+        },
+        "ops": [
+          {
+            "op": "hollowBox",
+            "x0": -7,
+            "y0": 1,
+            "z0": -6,
+            "x1": 7,
+            "y1": 8,
+            "z1": 6,
+            "wall": 1,
+            "color": "cedar",
+            "trim": "cedarDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 1,
+            "z0": 5,
+            "x1": 2,
+            "y1": 6,
+            "z1": 7
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 3,
+            "z0": 5,
+            "x1": -3,
+            "y1": 5,
+            "z1": 6,
+            "color": "amberGlow",
+            "emit": 1.1,
+            "mirrorX": true
+          },
+          {
+            "op": "roofGable",
+            "x0": -8,
+            "yBase": 8,
+            "z0": -7,
+            "x1": 8,
+            "z1": 7,
+            "rise": 7,
+            "axis": "z",
+            "color": "thatch",
+            "trim": "thatchShade"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 1,
+            "z0": -8,
+            "x1": 2,
+            "y1": 15,
+            "z1": -5,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 1,
+            "z0": 8,
+            "x1": -5,
+            "y1": 7,
+            "z1": 9,
+            "color": "cedarDark",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -7,
+            "y0": 7,
+            "z0": 6,
+            "x1": 7,
+            "y1": 8,
+            "z1": 9,
+            "color": "cedarDark"
+          },
+          {
+            "op": "cylinder",
+            "axis": "y",
+            "cx": 7,
+            "y0": 1,
+            "y1": 2,
+            "cz": 7,
+            "radius": 1.6,
+            "color": "stump"
+          },
+          {
+            "op": "box",
+            "x0": 6,
+            "y0": 2,
+            "z0": 7,
+            "x1": 8,
+            "y1": 4,
+            "z1": 8,
+            "color": "flint"
+          },
+          {
+            "op": "line",
+            "x0": 7,
+            "y0": 3,
+            "z0": 7,
+            "x1": 9,
+            "y1": 6,
+            "z1": 8,
+            "radius": 0.45,
+            "color": "plank"
+          },
+          {
+            "op": "cylinder",
+            "axis": "x",
+            "x0": -6,
+            "x1": -2,
+            "cy": 1,
+            "cz": 7,
+            "radius": 0.9,
+            "color": "hide"
+          }
+        ],
+        "parts": [
+          {
+            "name": "porchLantern",
+            "kind": "swingZ",
+            "speed": 1.4,
+            "amp": 0.14,
+            "pivot": [
+              0,
+              7,
+              8.5
+            ],
+            "ops": [
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -2,
+                "z0": 0,
+                "x1": 1,
+                "y1": 0,
+                "z1": 1,
+                "color": "cedarDark"
+              },
+              {
+                "op": "box",
+                "x0": 0,
+                "y0": -3,
+                "z0": 0,
+                "x1": 1,
+                "y1": -2,
+                "z1": 1,
+                "color": "amberGlow",
+                "emit": 1.4
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 1592,
+          "footprintX": 18,
+          "footprintZ": 18,
+          "maxY": 15
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 1.85,
+        "activity": "Families sharing bowls of berry stew beside the brook",
+        "statusLine": "Fresh diverted river water ripples right past the cedar porch"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071847581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-south-shelter",
+      "name": "Southern Hearth Shelter",
+      "description": "Timber workshop and storm shelter serving the second forest village group.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": -33,
+      "z": 65,
+      "yaw": 1.15,
+      "blueprint": {
+        "version": 1,
+        "name": "Smokehouse & Hide Hut",
+        "description": "Small wooden smokehouse cabin where hunters cure provisions over glowing birch embers and dry tanned hides on cedar frames.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "log": "#7e502f",
+          "logDark": "#54321a",
+          "plank": "#be8a52",
+          "roof": "#4f3724",
+          "stone": "#71767d",
+          "hideTan": "#d3a16a",
+          "hideRusset": "#a6643a",
+          "ember": "#ff7c2e",
+          "smoke": "#dfe4ea"
+        },
+        "ops": [
+          {
+            "op": "hollowBox",
+            "x0": -6,
+            "y0": 0,
+            "z0": -5,
+            "x1": 6,
+            "y1": 7,
+            "z1": 5,
+            "wall": 1,
+            "color": "log",
+            "trim": "logDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 0,
+            "z0": 4,
+            "x1": 2,
+            "y1": 5,
+            "z1": 6
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -1,
+            "x1": 1,
+            "y1": 1,
+            "z1": 1,
+            "color": "ember",
+            "emit": 1.45
+          },
+          {
+            "op": "roofGable",
+            "x0": -7,
+            "yBase": 7,
+            "z0": -6,
+            "x1": 7,
+            "z1": 6,
+            "rise": 5,
+            "axis": "x",
+            "color": "roof",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 10,
+            "z0": -1,
+            "x1": 1,
+            "y1": 13,
+            "z1": 1,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": -2,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": 3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 4,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 1,
+            "z0": -2,
+            "x1": 8,
+            "y1": 4,
+            "z1": 3,
+            "color": "hideTan"
+          }
+        ],
+        "parts": [
+          {
+            "name": "smokePuff",
+            "kind": "bob",
+            "speed": 1,
+            "amp": 0.45,
+            "pivot": [
+              0,
+              15,
+              0
+            ],
+            "ops": [
+              {
+                "op": "sphere",
+                "cx": 0,
+                "cy": 0,
+                "cz": 0,
+                "rx": 1.2,
+                "ry": 0.9,
+                "rz": 1.2,
+                "color": "smoke"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 942,
+          "footprintX": 15,
+          "footprintZ": 12,
+          "maxY": 16
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 1.15,
+        "activity": "Storing split pine logs & sheltering southern villagers",
+        "statusLine": "Firewood stacked dry under the Southern Hearth Shelter"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071857581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-fisher-hut-1",
+      "name": "Harbor Fisher Hut",
+      "description": "Coastal plank hut overlooking the wooden sea dock where fishers mend nets and pack daytime catches.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": 36.8,
+      "z": 140.5,
+      "yaw": 0.12,
+      "blueprint": {
+        "version": 1,
+        "name": "Smokehouse & Hide Hut",
+        "description": "Small wooden smokehouse cabin where hunters cure provisions over glowing birch embers and dry tanned hides on cedar frames.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "log": "#7e502f",
+          "logDark": "#54321a",
+          "plank": "#be8a52",
+          "roof": "#4f3724",
+          "stone": "#71767d",
+          "hideTan": "#d3a16a",
+          "hideRusset": "#a6643a",
+          "ember": "#ff7c2e",
+          "smoke": "#dfe4ea"
+        },
+        "ops": [
+          {
+            "op": "hollowBox",
+            "x0": -6,
+            "y0": 0,
+            "z0": -5,
+            "x1": 6,
+            "y1": 7,
+            "z1": 5,
+            "wall": 1,
+            "color": "log",
+            "trim": "logDark"
+          },
+          {
+            "op": "clear",
+            "x0": -2,
+            "y0": 0,
+            "z0": 4,
+            "x1": 2,
+            "y1": 5,
+            "z1": 6
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 0,
+            "z0": -1,
+            "x1": 1,
+            "y1": 1,
+            "z1": 1,
+            "color": "ember",
+            "emit": 1.45
+          },
+          {
+            "op": "roofGable",
+            "x0": -7,
+            "yBase": 7,
+            "z0": -6,
+            "x1": 7,
+            "z1": 6,
+            "rise": 5,
+            "axis": "x",
+            "color": "roof",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -1,
+            "y0": 10,
+            "z0": -1,
+            "x1": 1,
+            "y1": 13,
+            "z1": 1,
+            "color": "stone"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": -2,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 0,
+            "z0": 3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "logDark"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 4,
+            "z0": -3,
+            "x1": 8,
+            "y1": 5,
+            "z1": 4,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 7,
+            "y0": 1,
+            "z0": -2,
+            "x1": 8,
+            "y1": 4,
+            "z1": 3,
+            "color": "hideTan"
+          }
+        ],
+        "parts": [
+          {
+            "name": "smokePuff",
+            "kind": "bob",
+            "speed": 1,
+            "amp": 0.45,
+            "pivot": [
+              0,
+              15,
+              0
+            ],
+            "ops": [
+              {
+                "op": "sphere",
+                "cx": 0,
+                "cy": 0,
+                "cz": 0,
+                "rx": 1.2,
+                "ry": 0.9,
+                "rz": 1.2,
+                "color": "smoke"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 942,
+          "footprintX": 15,
+          "footprintZ": 12,
+          "maxY": 16
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": 0.12,
+        "activity": "Packing freshly caught sea fish for the village",
+        "statusLine": "Salty breeze and drying nets at Harbor Fisher Hut"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071867581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-fisher-hut-2",
+      "name": "Saltwater Smokehouse Hut",
+      "description": "Timber dockside hut beside the pier storing oars, baskets, and cured sea fish.",
+      "category": "building",
+      "scaleClass": "medium",
+      "x": 48,
+      "z": 141,
+      "yaw": -0.18,
+      "blueprint": {
+        "version": 1,
+        "name": "Flint & Toolmaker Shed",
+        "description": "Open-timber hunter craft shed where villagers knap flint arrowheads, lash rock axes, and sharpen stone pickaxes on a spinning sandstone wheel.",
+        "category": "building",
+        "scaleClass": "medium",
+        "palette": {
+          "timber": "#8c5b34",
+          "timberDark": "#5b381f",
+          "plank": "#c4935e",
+          "slate": "#6b737d",
+          "flint": "#9fb0bd",
+          "flintBright": "#d6e0e8",
+          "sandstone": "#d1ba8c",
+          "leather": "#7a4728",
+          "embers": "#ff8c38"
+        },
+        "ops": [
+          {
+            "op": "pillars",
+            "x0": -8,
+            "y0": 0,
+            "z0": -6,
+            "x1": 8,
+            "y1": 8,
+            "z1": 7,
+            "color": "timberDark"
+          },
+          {
+            "op": "box",
+            "x0": -8,
+            "y0": 0,
+            "z0": -6,
+            "x1": 8,
+            "y1": 6,
+            "z1": -5,
+            "color": "timber"
+          },
+          {
+            "op": "roofGable",
+            "x0": -9,
+            "yBase": 8,
+            "z0": -7,
+            "x1": 9,
+            "z1": 8,
+            "rise": 5,
+            "axis": "x",
+            "color": "timberDark",
+            "trim": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -5,
+            "y0": 0,
+            "z0": -4,
+            "x1": 4,
+            "y1": 2,
+            "z1": -1,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 2,
+            "z0": -3,
+            "x1": -1,
+            "y1": 3,
+            "z1": -2,
+            "color": "timber"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -4,
+            "x1": 0,
+            "y1": 3,
+            "z1": -1,
+            "color": "flintBright"
+          },
+          {
+            "op": "box",
+            "x0": 1,
+            "y0": 2,
+            "z0": -3,
+            "x1": 4,
+            "y1": 3,
+            "z1": -2,
+            "color": "leather"
+          },
+          {
+            "op": "box",
+            "x0": 2,
+            "y0": 2,
+            "z0": -4,
+            "x1": 3,
+            "y1": 3,
+            "z1": 0,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 0,
+            "z0": 2,
+            "x1": 7,
+            "y1": 1,
+            "z1": 5,
+            "color": "timberDark"
+          },
+          {
+            "op": "line",
+            "x0": 6,
+            "y0": 0,
+            "z0": 3,
+            "x1": 6,
+            "y1": 7,
+            "z1": 3,
+            "radius": 0.4,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 6,
+            "z0": 2,
+            "x1": 7,
+            "y1": 8,
+            "z1": 4,
+            "color": "flintBright"
+          },
+          {
+            "op": "line",
+            "x0": 6,
+            "y0": 0,
+            "z0": 5,
+            "x1": 6,
+            "y1": 7,
+            "z1": 5,
+            "radius": 0.4,
+            "color": "timber"
+          },
+          {
+            "op": "box",
+            "x0": 5,
+            "y0": 6,
+            "z0": 4,
+            "x1": 7,
+            "y1": 7,
+            "z1": 6,
+            "color": "flint"
+          },
+          {
+            "op": "box",
+            "x0": -6,
+            "y0": 0,
+            "z0": 3,
+            "x1": -3,
+            "y1": 3,
+            "z1": 5,
+            "color": "timberDark"
+          }
+        ],
+        "parts": [
+          {
+            "name": "sharpeningWheel",
+            "kind": "spinX",
+            "speed": 1.6,
+            "pivot": [
+              -4.5,
+              5.5,
+              4
+            ],
+            "ops": [
+              {
+                "op": "cylinder",
+                "axis": "x",
+                "x0": -2,
+                "x1": 0,
+                "cy": 0,
+                "cz": 0,
+                "radius": 1.8,
+                "color": "sandstone"
+              }
+            ]
+          }
+        ],
+        "stats": {
+          "voxels": 1246,
+          "footprintX": 18,
+          "footprintZ": 15,
+          "maxY": 13
+        }
+      },
+      "behavior": {
+        "type": "landmark",
+        "facingYaw": -0.18,
+        "activity": "Smoking sea bass & repairing wooden oars by the pier",
+        "statusLine": "Warm coastal lantern beside the sea dock boardwalk"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071877581,
+      "isSeed": true
+    },
+    {
+      "id": "seed-dock-boat",
+      "name": "Tidewater Outrigger Boat",
+      "description": "Hand-carved pine fishing skiff moored in the gentle swell right beside the sea dock.",
+      "category": "watercraft",
+      "scaleClass": "medium",
+      "x": 47.5,
+      "z": 165,
+      "yaw": 0.15,
+      "blueprint": {
+        "version": 1,
+        "name": "Tidewater Outrigger Boat",
+        "description": "Pine plank fishing boat gently bobbing beside the coastal sea dock.",
+        "category": "watercraft",
+        "scaleClass": "medium",
+        "palette": {
+          "hull": "#8c5630",
+          "hullDark": "#5e361c",
+          "plank": "#cfa068",
+          "sail": "#f4ebd8",
+          "lantern": "#ffb84c"
+        },
+        "ops": [
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 0,
+            "z0": -6,
+            "x1": 3,
+            "y1": 1,
+            "z1": 6,
+            "color": "hullDark"
+          },
+          {
+            "op": "box",
+            "x0": -4,
+            "y0": 1,
+            "z0": -5,
+            "x1": -3,
+            "y1": 3,
+            "z1": 5,
+            "color": "hull",
+            "mirrorX": true
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 1,
+            "z0": -6,
+            "x1": 3,
+            "y1": 3,
+            "z1": -5,
+            "color": "hull"
+          },
+          {
+            "op": "box",
+            "x0": -3,
+            "y0": 1,
+            "z0": 5,
+            "x1": 3,
+            "y1": 3,
+            "z1": 6,
+            "color": "hull"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 2,
+            "z0": -1,
+            "x1": 2,
+            "y1": 3,
+            "z1": 0,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": 0,
+            "y0": 1,
+            "z0": 1,
+            "x1": 1,
+            "y1": 9,
+            "z1": 2,
+            "color": "plank"
+          },
+          {
+            "op": "box",
+            "x0": -2,
+            "y0": 5,
+            "z0": 2,
+            "x1": 2,
+            "y1": 8,
+            "z1": 3,
+            "color": "sail"
+          }
+        ],
+        "parts": [],
+        "stats": {
+          "voxels": 160,
+          "footprintX": 8,
+          "footprintZ": 12,
+          "maxY": 9
+        }
+      },
+      "behavior": {
+        "type": "water_float",
+        "speed": 0.4,
+        "pondX": 47.5,
+        "pondZ": 165,
+        "radius": 1.8,
+        "statusLine": "Bobbing gently beside the wooden sea dock pier"
+      },
+      "integratedLevel": 2,
+      "createdAt": 1797071887581,
+      "isSeed": true
+    }
+  ],
+  "paths": [
+    {
+      "id": "path-valley-west",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          -22,
+          4
+        ],
+        [
+          -14,
+          1
+        ],
+        [
+          -8,
+          -2
+        ],
+        [
+          -14,
+          -10
+        ],
+        [
+          -16,
+          -15
+        ]
+      ]
+    },
+    {
+      "id": "path-valley-north",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          -4,
+          -3
+        ],
+        [
+          -1,
+          -11
+        ],
+        [
+          3.5,
+          -16.5
+        ],
+        [
+          5,
+          -24
+        ]
+      ]
+    },
+    {
+      "id": "path-valley-south",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          -4,
+          -3
+        ],
+        [
+          -7.5,
+          5.5
+        ],
+        [
+          -12.5,
+          10.4
+        ],
+        [
+          -3.5,
+          10.2
+        ],
+        [
+          6.5,
+          7
+        ],
+        [
+          18.2,
+          4.5
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          44,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "path-cave-trail",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          -17,
+          -19
+        ],
+        [
+          -21,
+          -28
+        ],
+        [
+          -24,
+          -38.8
+        ]
+      ]
+    },
+    {
+      "id": "path-south-forest",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          6.5,
+          19.5
+        ],
+        [
+          8.5,
+          29
+        ],
+        [
+          1.8,
+          39.2
+        ],
+        [
+          -4.2,
+          45.8
+        ],
+        [
+          -11.5,
+          52
+        ],
+        [
+          -21.5,
+          61.5
+        ],
+        [
+          -28.5,
+          64.5
+        ]
+      ]
+    },
+    {
+      "id": "path-dock-trail",
+      "kind": "dirt_trail",
+      "points": [
+        [
+          13.5,
+          47
+        ],
+        [
+          20.6,
+          48
+        ],
+        [
+          26.8,
+          49
+        ],
+        [
+          29,
+          82
+        ],
+        [
+          35,
+          116
+        ],
+        [
+          41,
+          143.5
+        ]
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "prop-bench-campfire",
+      "kind": "bench",
+      "x": -0.5,
+      "z": 3.5,
+      "yaw": -0.8,
+      "label": "Hewn Log Bench"
+    },
+    {
+      "id": "prop-sign-trail",
+      "kind": "signpost",
+      "x": 2.5,
+      "z": -8.5,
+      "yaw": -0.4,
+      "label": "Hunter Valley Trail"
+    },
+    {
+      "id": "prop-torch-valley-n",
+      "kind": "torch_post",
+      "x": -10.5,
+      "z": -8,
+      "yaw": 0,
+      "label": "Valley Torch"
+    },
+    {
+      "id": "prop-torch-valley-w",
+      "kind": "torch_post",
+      "x": -20.5,
+      "z": 0.5,
+      "yaw": 0.4,
+      "label": "Smithy Torch"
+    },
+    {
+      "id": "prop-torch-bridge",
+      "kind": "torch_post",
+      "x": 10.5,
+      "z": 6.8,
+      "yaw": 0,
+      "label": "River Crossing Torch"
+    },
+    {
+      "id": "prop-torch-cave",
+      "kind": "torch_post",
+      "x": -20.5,
+      "z": -35.5,
+      "yaw": 0.2,
+      "label": "Cliff Cave Torch"
+    },
+    {
+      "id": "prop-torch-waterfall",
+      "kind": "torch_post",
+      "x": 4.5,
+      "z": -31.5,
+      "yaw": 0.3,
+      "label": "Waterfall Trail Torch"
+    },
+    {
+      "id": "prop-torch-coop",
+      "kind": "torch_post",
+      "x": -7.5,
+      "z": 12.2,
+      "yaw": 0,
+      "label": "Coop Gate Torch"
+    },
+    {
+      "id": "prop-torch-well",
+      "kind": "torch_post",
+      "x": 13.8,
+      "z": 27.5,
+      "yaw": 0.1,
+      "label": "River Well Torch"
+    },
+    {
+      "id": "prop-torch-shelter",
+      "kind": "torch_post",
+      "x": -7.5,
+      "z": 36.5,
+      "yaw": -0.2,
+      "label": "Trail Shelter Torch"
+    },
+    {
+      "id": "prop-torch-south-1",
+      "kind": "torch_post",
+      "x": -20.5,
+      "z": 54,
+      "yaw": 0.3,
+      "label": "Deepwood Torch"
+    },
+    {
+      "id": "prop-torch-south-2",
+      "kind": "torch_post",
+      "x": -28,
+      "z": 69.5,
+      "yaw": 0.5,
+      "label": "Brookside Torch"
+    },
+    {
+      "id": "prop-torch-woods-w",
+      "kind": "torch_post",
+      "x": -45,
+      "z": 16,
+      "yaw": 0.2,
+      "label": "West Pines Torch"
+    },
+    {
+      "id": "prop-torch-woods-e",
+      "kind": "torch_post",
+      "x": 42,
+      "z": 14,
+      "yaw": -0.3,
+      "label": "East Hill Torch"
+    },
+    {
+      "id": "prop-torch-woods-se",
+      "kind": "torch_post",
+      "x": 32,
+      "z": 96,
+      "yaw": 0.1,
+      "label": "Estuary Path Torch"
+    },
+    {
+      "id": "prop-torch-dock-entry",
+      "kind": "torch_post",
+      "x": 37.5,
+      "z": 145,
+      "yaw": 0,
+      "label": "Harbor Pier Torch"
+    },
+    {
+      "id": "prop-torch-dock-east",
+      "kind": "torch_post",
+      "x": 44.5,
+      "z": 145,
+      "yaw": 0,
+      "label": "Harbor Lantern Post"
+    },
+    {
+      "id": "prop-flowers-valley",
+      "kind": "flower_patch",
+      "x": -10.5,
+      "z": -18.5,
+      "yaw": 0
+    },
+    {
+      "id": "prop-flowers-bank",
+      "kind": "flower_patch",
+      "x": 4.5,
+      "z": -29.5,
+      "yaw": 0.4
+    },
+    {
+      "id": "prop-flowers-south",
+      "kind": "flower_patch",
+      "x": -18,
+      "z": 60,
+      "yaw": 0.8
+    }
+  ],
+  "terrainZones": [
+    {
+      "id": "zone-waterfall-moss",
+      "biome": "misty_moss",
+      "x": 11,
+      "z": -35,
+      "radius": 16,
+      "intensity": 0.95
+    },
+    {
+      "id": "zone-mountain-granite",
+      "biome": "stone_plaza",
+      "x": -22,
+      "z": -52,
+      "radius": 26,
+      "intensity": 0.9
+    },
+    {
+      "id": "zone-pine-valley",
+      "biome": "forest_glade",
+      "x": -8,
+      "z": -2,
+      "radius": 34,
+      "intensity": 0.85
+    },
+    {
+      "id": "zone-south-settlement",
+      "biome": "forest_glade",
+      "x": -24,
+      "z": 62,
+      "radius": 22,
+      "intensity": 0.8
+    },
+    {
+      "id": "zone-fisher-cove",
+      "biome": "sandy_shore",
+      "x": 41,
+      "z": 145,
+      "radius": 18,
+      "intensity": 0.9
+    }
+  ],
+  "villagers": [
+    {
+      "id": "hunter-kael",
+      "ageGroup": "adult",
+      "spouseId": "hunter-mira",
+      "role": "hunter",
+      "hatColor": "#7a4e2d",
+      "shirtColor": "#9c6638",
+      "homeX": -15,
+      "homeZ": -10,
+      "stops": [
+        [
+          -15,
+          -10
+        ],
+        [
+          -4,
+          -3
+        ],
+        [
+          -22,
+          4
+        ],
+        [
+          10,
+          4.5
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Nadia Moss"
+    },
+    {
+      "id": "hunter-mira",
+      "ageGroup": "adult",
+      "spouseId": "hunter-kael",
+      "role": "tracker",
+      "hatColor": "#3e6b3e",
+      "shirtColor": "#7c5234",
+      "homeX": 1,
+      "homeZ": -17,
+      "stops": [
+        [
+          1,
+          -17
+        ],
+        [
+          6,
+          -29
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          18.2,
+          4.5
+        ],
+        [
+          30,
+          5
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Wren Fletcher"
+    },
+    {
+      "id": "hunter-torin",
+      "ageGroup": "adult",
+      "role": "woodcutter",
+      "hatColor": "#5e636b",
+      "shirtColor": "#8c5632",
+      "homeX": -23,
+      "homeZ": -38,
+      "stops": [
+        [
+          -24,
+          -42
+        ],
+        [
+          -38,
+          -22
+        ],
+        [
+          -17,
+          -15
+        ],
+        [
+          -23,
+          3
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Ivor Thorne"
+    },
+    {
+      "id": "hunter-sora",
+      "ageGroup": "adult",
+      "spouseId": "hunter-bram",
+      "role": "merchant",
+      "hatColor": "#d9822b",
+      "shirtColor": "#b85c38",
+      "homeX": -6,
+      "homeZ": -2,
+      "stops": [
+        [
+          -6,
+          -2
+        ],
+        [
+          -11,
+          8
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          -15,
+          -11
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Juniper Stone"
+    },
+    {
+      "id": "hunter-bram",
+      "ageGroup": "adult",
+      "spouseId": "hunter-sora",
+      "role": "alchemist",
+      "hatColor": "#48588f",
+      "shirtColor": "#5b6e56",
+      "homeX": -24,
+      "homeZ": 7,
+      "stops": [
+        [
+          -24,
+          7
+        ],
+        [
+          -18,
+          -4
+        ],
+        [
+          -8,
+          -7
+        ],
+        [
+          -12,
+          33
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Milo Thorne"
+    },
+    {
+      "id": "hunter-lina",
+      "ageGroup": "adult",
+      "role": "preacher",
+      "hatColor": "#f0dfa8",
+      "shirtColor": "#754c78",
+      "homeX": -12,
+      "homeZ": 11,
+      "stops": [
+        [
+          -12,
+          11
+        ],
+        [
+          -4,
+          -3
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          -22,
+          61
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Pippa Wilder"
+    },
+    {
+      "id": "hunter-orin",
+      "ageGroup": "elder",
+      "role": "elder_storyteller",
+      "hatColor": "#9c9ea6",
+      "shirtColor": "#7d6852",
+      "homeX": -5,
+      "homeZ": 1,
+      "stops": [
+        [
+          -5,
+          1
+        ],
+        [
+          -12,
+          -8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          -10,
+          6
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Emrys Greenbough"
+    },
+    {
+      "id": "hunter-tala",
+      "ageGroup": "kid",
+      "role": "child",
+      "hatColor": "#e6a83e",
+      "shirtColor": "#6da665",
+      "homeX": -10,
+      "homeZ": 3,
+      "stops": [
+        [
+          -10,
+          3
+        ],
+        [
+          -13.5,
+          11.5
+        ],
+        [
+          -3,
+          -2
+        ],
+        [
+          -16,
+          -6
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Tamsin Vale"
+    },
+    {
+      "id": "south-woodcutter-1",
+      "ageGroup": "adult",
+      "spouseId": "south-parent-2",
+      "role": "woodcutter",
+      "hatColor": "#6b4728",
+      "shirtColor": "#a65d38",
+      "homeX": -24,
+      "homeZ": 60,
+      "stops": [
+        [
+          -24,
+          60
+        ],
+        [
+          -38,
+          56
+        ],
+        [
+          -21,
+          69
+        ],
+        [
+          -15,
+          52
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Delia Wilder"
+    },
+    {
+      "id": "south-parent-2",
+      "ageGroup": "adult",
+      "spouseId": "south-woodcutter-1",
+      "role": "gatherer",
+      "hatColor": "#738f54",
+      "shirtColor": "#b87a4b",
+      "homeX": -22,
+      "homeZ": 68,
+      "stops": [
+        [
+          -22,
+          68
+        ],
+        [
+          -14,
+          60
+        ],
+        [
+          9.5,
+          29.5
+        ],
+        [
+          -25,
+          58
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Milo Wood"
+    },
+    {
+      "id": "south-kid-1",
+      "ageGroup": "kid",
+      "role": "child",
+      "hatColor": "#d96b43",
+      "shirtColor": "#d9b45b",
+      "homeX": -25,
+      "homeZ": 64,
+      "stops": [
+        [
+          -25,
+          64
+        ],
+        [
+          -16,
+          61
+        ],
+        [
+          -22,
+          70
+        ],
+        [
+          -30,
+          63
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Tamsin Dale"
+    },
+    {
+      "id": "south-elder-1",
+      "ageGroup": "elder",
+      "role": "elder_storyteller",
+      "hatColor": "#b0b4ba",
+      "shirtColor": "#6d5846",
+      "homeX": -29,
+      "homeZ": 63,
+      "stops": [
+        [
+          -29,
+          63
+        ],
+        [
+          -23,
+          60
+        ],
+        [
+          -20,
+          67
+        ],
+        [
+          -26,
+          66
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Wren Brook"
+    },
+    {
+      "id": "dock-fisher-1",
+      "ageGroup": "adult",
+      "role": "fisher",
+      "hatColor": "#3e7068",
+      "shirtColor": "#5084a1",
+      "homeX": 39,
+      "homeZ": 146,
+      "stops": [
+        [
+          41,
+          166
+        ],
+        [
+          39,
+          144
+        ],
+        [
+          29,
+          96
+        ],
+        [
+          -4,
+          -2
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Sorrel Fletcher"
+    },
+    {
+      "id": "dock-fisher-2",
+      "ageGroup": "adult",
+      "role": "fisher",
+      "hatColor": "#466882",
+      "shirtColor": "#b07c4a",
+      "homeX": 43,
+      "homeZ": 144,
+      "stops": [
+        [
+          41,
+          169
+        ],
+        [
+          44,
+          143
+        ],
+        [
+          37,
+          143
+        ],
+        [
+          41,
+          156
+        ]
+      ],
+      "usesTransit": false,
+      "name": "Emrys Cliff"
+    }
+  ],
+  "contributorCount": 0,
+  "contributionCount": 0,
+  "lastWeaveNote": "Torches warm the deep pines, streams feed both forest villages, and dock fishers haul fresh catches from the sea."
+}
